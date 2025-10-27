@@ -38,10 +38,6 @@ export const updateSearchCount = async (searchTerm, movie) => { // first movie i
   } catch (error) {
     console.error(error)
   }
-
-
-
-
 }
 
 export const getTrendingMovies = async () => {
